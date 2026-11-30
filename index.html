@@ -217,6 +217,7 @@ tailwind.config = {
           <a href="#" data-seite="projects-projekt2">Portfolio-Website</a>
           <a href="#" data-seite="projects-projekt3">FHDW-Campus</a>
           <a href="#" data-seite="projects-projekt4">n8n</a>
+          <a href="#" data-seite="projects-clawd">Clawd Widget</a>
         </div>
       </div>
 
@@ -273,6 +274,7 @@ tailwind.config = {
         <a href="#" data-seite="projects-projekt2" class="nav-link">Portfolio-Website</a>
         <a href="#" data-seite="projects-projekt3" class="nav-link">FHDW-Campus</a>
         <a href="#" data-seite="projects-projekt4" class="nav-link">n8n</a>
+        <a href="#" data-seite="projects-clawd" class="nav-link">Clawd Widget</a>
       </div>
     </div>
 
@@ -776,6 +778,26 @@ const seiten = {
             </div>
           </div>
 
+          <!-- Projekt 5: Clawd Widget -->
+          <div class="projekt-block group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-surface-container-high/20 soft-elevation" onclick="seiteWechseln('projects-clawd')">
+            <div class="aspect-video overflow-hidden">
+              <img alt="Clawd Widget" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="images/clawd/demo.gif"/>
+            </div>
+            <div class="p-md">
+              <div class="flex flex-wrap gap-xs mb-sm">
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Desktop</span>
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D</span>
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Open Source</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-sm">Clawd Widget</h3>
+              <p class="font-body-md text-on-surface-variant mb-md">Ein Druck auf die Copilot-Taste, und ein animiertes 3D-Maskottchen läuft über den Desktop und fragt, mit welchem Claude-Werkzeug du starten willst.</p>
+              <div class="flex items-center text-secondary font-label-md gap-xs group-hover:gap-sm transition-all">
+                <span>Projekt ansehen</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
     </main>
@@ -997,6 +1019,70 @@ const seiten = {
       </div>
       <div class="flex justify-between items-center border-t border-surface-container pt-lg">
         <button onclick="seiteWechseln('projects-projekt3')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
+        </button>
+        <button onclick="seiteWechseln('projects-clawd')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          Nächstes Projekt <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </button>
+      </div>
+    </main>
+  `,
+
+  'projects-clawd': `
+    <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+      <button onclick="seiteWechseln('projects')" class="flex items-center gap-xs text-secondary font-label-md mb-lg hover:gap-sm transition-all">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span> Alle Projekte
+      </button>
+      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video">
+        <img src="images/clawd/demo.gif" alt="Clawd läuft über den Desktop und zeigt die Auswahl" class="w-full h-full object-cover"/>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-xl mb-xl">
+        <div class="lg:col-span-2">
+          <div class="flex flex-wrap gap-xs mb-md">
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Desktop</span>
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D</span>
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Open Source</span>
+          </div>
+          <h1 class="font-display text-display-mobile md:text-display text-primary mb-md">Clawd Widget</h1>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Neuere Laptops haben eine Copilot-Taste, die unter Linux nichts tut. Ich wollte sie sinnvoll belegen: Ein Druck, und Clawd – das Maskottchen von Claude – läuft unten rechts über den Bildschirm, dreht sich um, blinzelt und fragt per Sprechblase, womit es losgehen soll: Claude Code im Terminal, die Desktop-App oder Claude im Browser. Nach der Auswahl verpufft er in kleine Würfel.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Die Figur habe ich als Voxel-Modell in Blender gebaut und animiert (Laufen, Warten, Umdrehen, Verpuffen) und daraus 94 Einzelbilder gerendert. Das Widget selbst ist ein durchsichtiges Fenster in Python mit PySide6, das die Bilder abspielt. Eine KWin-Regel hält es über allen Fenstern, und über die Tastaturbelegung wird die Copilot-Taste erkannt. Ein zweiter Tastendruck oder 10 Sekunden ohne Auswahl lassen Clawd verschwinden – im Ruhezustand läuft nichts im Hintergrund.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-lg">Das Projekt ist mit Installationsskript und Anleitung auf GitHub veröffentlicht. Inoffizielles Fan-Projekt, nicht mit Anthropic verbunden.</p>
+          <a href="https://github.com/WKell04/clawd-widget" target="_blank" rel="noopener" class="inline-flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+            <i class="devicon-github-original text-[20px]"></i> Repository auf GitHub
+          </a>
+        </div>
+        <div class="bg-surface-container-lowest rounded-2xl p-lg soft-elevation border border-surface-container h-fit">
+          <h3 class="font-headline-md text-headline-md text-primary mb-md">Projektdetails</h3>
+          <div class="space-y-sm">
+            <div>
+              <p class="font-caption text-on-surface-variant">Zeitraum</p>
+              <p class="font-body-md text-on-surface font-semibold">Oktober – November 2026</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Rolle</p>
+              <p class="font-body-md text-on-surface font-semibold">Solo-Projekt: 3D, Code &amp; Veröffentlichung</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Technologien</p>
+              <div class="flex flex-wrap gap-xs mt-xs">
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Blender</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Python</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">PySide6</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">KDE Plasma</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Bash</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-lg">Galerie</h2>
+      <div class="grid grid-cols-1 gap-gutter mb-xl">
+        <div class="rounded-2xl overflow-hidden soft-elevation">
+          <img src="images/clawd/sprites.png" alt="Animationsphasen von Clawd: Laufen, Umdrehen, Blinzeln, Verpuffen" class="w-full h-auto"/>
+        </div>
+      </div>
+      <div class="flex justify-between items-center border-t border-surface-container pt-lg">
+        <button onclick="seiteWechseln('projects-projekt4')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
           <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
         </button>
         <div></div>
