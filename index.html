@@ -219,6 +219,7 @@ tailwind.config = {
           <a href="#" data-seite="projects-projekt4">n8n</a>
           <a href="#" data-seite="projects-clawd">Clawd Widget</a>
           <a href="#" data-seite="projects-farm">Farm Wallpaper</a>
+          <a href="#" data-seite="projects-orgwars">Org-Wars</a>
         </div>
       </div>
 
@@ -277,6 +278,7 @@ tailwind.config = {
         <a href="#" data-seite="projects-projekt4" class="nav-link">n8n</a>
         <a href="#" data-seite="projects-clawd" class="nav-link">Clawd Widget</a>
         <a href="#" data-seite="projects-farm" class="nav-link">Farm Wallpaper</a>
+        <a href="#" data-seite="projects-orgwars" class="nav-link">Org-Wars</a>
       </div>
     </div>
 
@@ -819,6 +821,26 @@ const seiten = {
             </div>
           </div>
 
+          <!-- Projekt 7: Org-Wars -->
+          <div class="projekt-block group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-surface-container-high/20 soft-elevation" onclick="seiteWechseln('projects-orgwars')">
+            <div class="aspect-video overflow-hidden">
+              <img alt="Org-Wars" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="images/orgwars/runner.jpg"/>
+            </div>
+            <div class="p-md">
+              <div class="flex flex-wrap gap-xs mb-sm">
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Game</span>
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D</span>
+                <span class="px-sm py-xs bg-secondary/10 text-secondary rounded-full font-label-md text-[12px] uppercase tracking-wider">In Arbeit</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-sm">Org-Wars</h3>
+              <p class="font-body-md text-on-surface-variant mb-md">Ein 3D-Fantasy-Spiel in First-Person: Ork-Wellen stürmen einen Weg entlang, du kämpfst selbst und baust mit erbeutetem Gold Fallen und Türme.</p>
+              <div class="flex items-center text-secondary font-label-md gap-xs group-hover:gap-sm transition-all">
+                <span>Projekt ansehen</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
     </main>
@@ -1166,6 +1188,69 @@ const seiten = {
       </div>
       <div class="flex justify-between items-center border-t border-surface-container pt-lg">
         <button onclick="seiteWechseln('projects-clawd')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
+        </button>
+        <button onclick="seiteWechseln('projects-orgwars')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          Nächstes Projekt <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </button>
+      </div>
+    </main>
+  `,
+
+  'projects-orgwars': `
+    <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+      <button onclick="seiteWechseln('projects')" class="flex items-center gap-xs text-secondary font-label-md mb-lg hover:gap-sm transition-all">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span> Alle Projekte
+      </button>
+      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video">
+        <img src="images/orgwars/runner.jpg" alt="Runner-Ork mit Kettenmorgenstern, in Blender modelliert" class="w-full h-full object-cover"/>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-xl mb-xl">
+        <div class="lg:col-span-2">
+          <div class="flex flex-wrap gap-xs mb-md">
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Game</span>
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D</span>
+            <span class="px-sm py-xs bg-secondary/10 text-secondary rounded-full font-label-md text-[12px] uppercase tracking-wider">In Arbeit</span>
+          </div>
+          <h1 class="font-display text-display-mobile md:text-display text-primary mb-md">Org-Wars</h1>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Mein erstes eigenes Spiel: ein wellenbasiertes Fantasy-Spiel in First-Person. Gegnerwellen laufen über einen Weg auf dich zu. Am Anfang kämpfst du selbst im Nahkampf, mit dem Gold aus jeder Welle baust du den Weg aus – mit Fallen, Türmen, Mauern und Toren – oder verbesserst deine eigene Ausrüstung. Nach zehn Wellen ist das Spiel gewonnen.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Bisher liegt der Schwerpunkt auf den Gegnern. Alle Modelle baue ich in Blender, zu großen Teilen per Python-Skript: vom Standard-Ork über einen schweren Tank-Ork und einen flinken Runner mit Kettenmorgenstern bis zu Höhlentroll, Schamane, Warg-Reiter und Riesenspinne. Gerade werden die ersten Gegner geriggt und animiert und als glTF in die Godot-Engine übernommen.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed">Ziel ist eine erste spielbare Version mit Nahkampf, einem Gegnertyp, ein paar Fallen und einem Turm – und langfristig eine Veröffentlichung auf Steam.</p>
+        </div>
+        <div class="bg-surface-container-lowest rounded-2xl p-lg soft-elevation border border-surface-container h-fit">
+          <h3 class="font-headline-md text-headline-md text-primary mb-md">Projektdetails</h3>
+          <div class="space-y-sm">
+            <div>
+              <p class="font-caption text-on-surface-variant">Zeitraum</p>
+              <p class="font-body-md text-on-surface font-semibold">Seit November 2026</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Rolle</p>
+              <p class="font-body-md text-on-surface font-semibold">Solo-Projekt: Game Design &amp; 3D</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Technologien</p>
+              <div class="flex flex-wrap gap-xs mt-xs">
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Godot 4</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">GDScript</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Blender</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-lg">Galerie</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-xl">
+        <div class="rounded-2xl overflow-hidden soft-elevation aspect-video">
+          <img src="images/orgwars/gegner.jpg" alt="Übersicht aller bisherigen Gegnermodelle" class="w-full h-full object-cover"/>
+        </div>
+        <div class="rounded-2xl overflow-hidden soft-elevation aspect-video">
+          <img src="images/orgwars/ork_standard.jpg" alt="Standard-Ork mit Schwert" class="w-full h-full object-cover"/>
+        </div>
+      </div>
+      <div class="flex justify-between items-center border-t border-surface-container pt-lg">
+        <button onclick="seiteWechseln('projects-farm')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
           <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
         </button>
         <div></div>
