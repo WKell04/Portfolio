@@ -221,6 +221,7 @@ tailwind.config = {
           <a href="#" data-seite="projects-farm">Farm Wallpaper</a>
           <a href="#" data-seite="projects-orgwars">Org-Wars</a>
           <a href="#" data-seite="projects-uebersetzer">Übersetzer Widget</a>
+          <a href="#" data-seite="projects-brain">Brain 3D</a>
         </div>
       </div>
 
@@ -281,6 +282,7 @@ tailwind.config = {
         <a href="#" data-seite="projects-farm" class="nav-link">Farm Wallpaper</a>
         <a href="#" data-seite="projects-orgwars" class="nav-link">Org-Wars</a>
         <a href="#" data-seite="projects-uebersetzer" class="nav-link">Übersetzer Widget</a>
+        <a href="#" data-seite="projects-brain" class="nav-link">Brain 3D</a>
       </div>
     </div>
 
@@ -863,6 +865,26 @@ const seiten = {
             </div>
           </div>
 
+          <!-- Projekt 9: Brain 3D -->
+          <div class="projekt-block group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-surface-container-high/20 soft-elevation" onclick="seiteWechseln('projects-brain')">
+            <div class="aspect-video overflow-hidden">
+              <img alt="Brain 3D" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="images/brain/gehirn.jpg"/>
+            </div>
+            <div class="p-md">
+              <div class="flex flex-wrap gap-xs mb-sm">
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D</span>
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D-Druck</span>
+                <span class="px-sm py-xs bg-secondary/10 text-secondary rounded-full font-label-md text-[12px] uppercase tracking-wider">In Arbeit</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-sm">Brain 3D</h3>
+              <p class="font-body-md text-on-surface-variant mb-md">Aus MRT-Schnittbildern ein 3D-Modell eines Gehirns rekonstruieren – als Render in Blender und als zweiteiliges Modell für den 3D-Drucker.</p>
+              <div class="flex items-center text-secondary font-label-md gap-xs group-hover:gap-sm transition-all">
+                <span>Projekt ansehen</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
     </main>
@@ -1327,6 +1349,67 @@ const seiten = {
       </div>
       <div class="flex justify-between items-center border-t border-surface-container pt-lg">
         <button onclick="seiteWechseln('projects-orgwars')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
+        </button>
+        <button onclick="seiteWechseln('projects-brain')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          Nächstes Projekt <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </button>
+      </div>
+    </main>
+  `,
+
+  'projects-brain': `
+    <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+      <button onclick="seiteWechseln('projects')" class="flex items-center gap-xs text-secondary font-label-md mb-lg hover:gap-sm transition-all">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span> Alle Projekte
+      </button>
+      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video">
+        <img src="images/brain/gehirn.jpg" alt="3D-Render eines Gehirns mit Blutgefäßen" class="w-full h-full object-cover"/>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-xl mb-xl">
+        <div class="lg:col-span-2">
+          <div class="flex flex-wrap gap-xs mb-md">
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D</span>
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">3D-Druck</span>
+            <span class="px-sm py-xs bg-secondary/10 text-secondary rounded-full font-label-md text-[12px] uppercase tracking-wider">In Arbeit</span>
+          </div>
+          <h1 class="font-display text-display-mobile md:text-display text-primary mb-md">Brain 3D</h1>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Ein MRT liefert keine 3D-Form, sondern einen Stapel Schnittbilder im DICOM-Format. In diesem Projekt baue ich daraus ein echtes 3D-Modell eines Gehirns – einmal als Render in Blender, inklusive der großen Blutgefäße, und einmal als Modell für den 3D-Drucker.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Die Pipeline ist komplett in Python: Die Schnittbilder werden eingelesen und zu einem Volumen zusammengesetzt, das Gehirn über Schwellwerte und Morphologie-Operationen freigestellt und daraus ein Mesh erzeugt. Die Blutgefäße kommen aus einer zweiten Aufnahmeserie. In Blender entstehen Materialien, Licht und Renders – und eine Ansicht, die die Faltungstiefe der Oberfläche farbig sichtbar macht.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed">Für den Druck wird das Modell in zwei Hälften geteilt, die über Stifte zusammengesteckt werden. Alle Teile sind wasserdicht exportiert, ein kleines Passungs-Testteil hilft, das richtige Spiel für die Stifte zu finden. Als Nächstes steht der Probedruck an.</p>
+        </div>
+        <div class="bg-surface-container-lowest rounded-2xl p-lg soft-elevation border border-surface-container h-fit">
+          <h3 class="font-headline-md text-headline-md text-primary mb-md">Projektdetails</h3>
+          <div class="space-y-sm">
+            <div>
+              <p class="font-caption text-on-surface-variant">Zeitraum</p>
+              <p class="font-body-md text-on-surface font-semibold">Seit November 2026</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Rolle</p>
+              <p class="font-body-md text-on-surface font-semibold">Solo-Projekt</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Technologien</p>
+              <div class="flex flex-wrap gap-xs mt-xs">
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Python</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">pydicom</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">NumPy</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">scikit-image</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Blender</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-lg">Galerie</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-xl">
+        <div class="rounded-2xl overflow-hidden soft-elevation aspect-video">
+          <img src="images/brain/faltung.jpg" alt="Gehirnoberfläche mit hervorgehobener Faltungstiefe" class="w-full h-full object-cover"/>
+        </div>
+      </div>
+      <div class="flex justify-between items-center border-t border-surface-container pt-lg">
+        <button onclick="seiteWechseln('projects-uebersetzer')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
           <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
         </button>
         <div></div>
