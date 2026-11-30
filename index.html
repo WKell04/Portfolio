@@ -220,6 +220,7 @@ tailwind.config = {
           <a href="#" data-seite="projects-clawd">Clawd Widget</a>
           <a href="#" data-seite="projects-farm">Farm Wallpaper</a>
           <a href="#" data-seite="projects-orgwars">Org-Wars</a>
+          <a href="#" data-seite="projects-uebersetzer">Übersetzer Widget</a>
         </div>
       </div>
 
@@ -279,6 +280,7 @@ tailwind.config = {
         <a href="#" data-seite="projects-clawd" class="nav-link">Clawd Widget</a>
         <a href="#" data-seite="projects-farm" class="nav-link">Farm Wallpaper</a>
         <a href="#" data-seite="projects-orgwars" class="nav-link">Org-Wars</a>
+        <a href="#" data-seite="projects-uebersetzer" class="nav-link">Übersetzer Widget</a>
       </div>
     </div>
 
@@ -841,6 +843,26 @@ const seiten = {
             </div>
           </div>
 
+          <!-- Projekt 8: Übersetzer Widget -->
+          <div class="projekt-block group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-surface-container-high/20 soft-elevation" onclick="seiteWechseln('projects-uebersetzer')">
+            <div class="aspect-video overflow-hidden">
+              <img alt="Übersetzer Widget" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="images/placeholder/placeholder.svg"/>
+            </div>
+            <div class="p-md">
+              <div class="flex flex-wrap gap-xs mb-sm">
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Desktop</span>
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Sprache</span>
+                <span class="px-sm py-xs bg-secondary/10 text-secondary rounded-full font-label-md text-[12px] uppercase tracking-wider">In Arbeit</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-sm">Übersetzer Widget</h3>
+              <p class="font-body-md text-on-surface-variant mb-md">Ein Panel-Widget für KDE Plasma, das Wörter zwischen Deutsch und Spanisch übersetzt – mit Alternativen nach Wortart und Verbkonjugation.</p>
+              <div class="flex items-center text-secondary font-label-md gap-xs group-hover:gap-sm transition-all">
+                <span>Projekt ansehen</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
     </main>
@@ -1251,6 +1273,60 @@ const seiten = {
       </div>
       <div class="flex justify-between items-center border-t border-surface-container pt-lg">
         <button onclick="seiteWechseln('projects-farm')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
+        </button>
+        <button onclick="seiteWechseln('projects-uebersetzer')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          Nächstes Projekt <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </button>
+      </div>
+    </main>
+  `,
+
+  'projects-uebersetzer': `
+    <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+      <button onclick="seiteWechseln('projects')" class="flex items-center gap-xs text-secondary font-label-md mb-lg hover:gap-sm transition-all">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span> Alle Projekte
+      </button>
+      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video">
+        <img src="images/placeholder/placeholder.svg" alt="Übersetzer Widget" class="w-full h-full object-cover"/>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-xl mb-xl">
+        <div class="lg:col-span-2">
+          <div class="flex flex-wrap gap-xs mb-md">
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Desktop</span>
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Sprache</span>
+            <span class="px-sm py-xs bg-secondary/10 text-secondary rounded-full font-label-md text-[12px] uppercase tracking-wider">In Arbeit</span>
+          </div>
+          <h1 class="font-display text-display-mobile md:text-display text-primary mb-md">Übersetzer Widget</h1>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Ein Wörterbuch direkt in der Taskleiste, ohne erst den Browser zu öffnen: Dafür habe ich ein eigenes Widget für das KDE-Plasma-Panel gebaut. Ein Klick auf das Icon oder das Tastenkürzel Meta + ^ öffnet oben rechts ein kleines Fenster, in das man ein Wort eintippt.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Das Widget übersetzt zwischen Deutsch und Spanisch, zeigt Alternativen sortiert nach Wortart und konjugiert spanische Verben direkt mit – zum Beispiel im Presente und Indefinido. Die Ergebnisse erscheinen in einem grünen Card-Design.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed">Technisch besteht es aus zwei Teilen: Die Oberfläche ist ein Plasma-Widget in QML, die Logik ein Python-Skript, das die Übersetzung abruft, die Verben lokal mit der Bibliothek verbecc konjugiert und das Ergebnis als JSON zurückgibt. Der Prototyp läuft im Alltag, gerade arbeite ich an kleineren Fehlern und an der Ladezeit bei Verben.</p>
+        </div>
+        <div class="bg-surface-container-lowest rounded-2xl p-lg soft-elevation border border-surface-container h-fit">
+          <h3 class="font-headline-md text-headline-md text-primary mb-md">Projektdetails</h3>
+          <div class="space-y-sm">
+            <div>
+              <p class="font-caption text-on-surface-variant">Zeitraum</p>
+              <p class="font-body-md text-on-surface font-semibold">Seit Oktober 2026</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Rolle</p>
+              <p class="font-body-md text-on-surface font-semibold">Solo-Projekt</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Technologien</p>
+              <div class="flex flex-wrap gap-xs mt-xs">
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Python</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">QML</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">KDE Plasma</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">verbecc</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-between items-center border-t border-surface-container pt-lg">
+        <button onclick="seiteWechseln('projects-orgwars')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
           <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
         </button>
         <div></div>
