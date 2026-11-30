@@ -218,6 +218,7 @@ tailwind.config = {
           <a href="#" data-seite="projects-projekt3">FHDW-Campus</a>
           <a href="#" data-seite="projects-projekt4">n8n</a>
           <a href="#" data-seite="projects-clawd">Clawd Widget</a>
+          <a href="#" data-seite="projects-farm">Farm Wallpaper</a>
         </div>
       </div>
 
@@ -275,6 +276,7 @@ tailwind.config = {
         <a href="#" data-seite="projects-projekt3" class="nav-link">FHDW-Campus</a>
         <a href="#" data-seite="projects-projekt4" class="nav-link">n8n</a>
         <a href="#" data-seite="projects-clawd" class="nav-link">Clawd Widget</a>
+        <a href="#" data-seite="projects-farm" class="nav-link">Farm Wallpaper</a>
       </div>
     </div>
 
@@ -798,6 +800,25 @@ const seiten = {
             </div>
           </div>
 
+          <!-- Projekt 6: Farm Wallpaper -->
+          <div class="projekt-block group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-surface-container-high/20 soft-elevation" onclick="seiteWechseln('projects-farm')">
+            <div class="aspect-video overflow-hidden">
+              <img alt="Farm Wallpaper" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="images/farm/flat_sunset.png"/>
+            </div>
+            <div class="p-md">
+              <div class="flex flex-wrap gap-xs mb-sm">
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Grafik</span>
+                <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Animation</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-sm">Farm Wallpaper</h3>
+              <p class="font-body-md text-on-surface-variant mb-md">Animiertes Desktop-Hintergrundbild, komplett per Python-Code gezeichnet: ein Bauernhof als nahtloser Loop, der sich mit der Tageszeit verändert.</p>
+              <div class="flex items-center text-secondary font-label-md gap-xs group-hover:gap-sm transition-all">
+                <span>Projekt ansehen</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
     </main>
@@ -1083,6 +1104,68 @@ const seiten = {
       </div>
       <div class="flex justify-between items-center border-t border-surface-container pt-lg">
         <button onclick="seiteWechseln('projects-projekt4')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
+        </button>
+        <button onclick="seiteWechseln('projects-farm')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
+          Nächstes Projekt <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </button>
+      </div>
+    </main>
+  `,
+
+  'projects-farm': `
+    <main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+      <button onclick="seiteWechseln('projects')" class="flex items-center gap-xs text-secondary font-label-md mb-lg hover:gap-sm transition-all">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span> Alle Projekte
+      </button>
+      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video">
+        <video src="images/farm/flat_sunset.webm" poster="images/farm/flat_sunset.png" autoplay muted loop playsinline class="w-full h-full object-cover"></video>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-xl mb-xl">
+        <div class="lg:col-span-2">
+          <div class="flex flex-wrap gap-xs mb-md">
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Grafik</span>
+            <span class="px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md text-[12px] uppercase tracking-wider">Animation</span>
+          </div>
+          <h1 class="font-display text-display-mobile md:text-display text-primary mb-md">Farm Wallpaper</h1>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Ein animiertes Hintergrundbild für meinen KDE-Plasma-Desktop: ein Bauernhof auf einem Hügel, mit Windmühle, Scheune, Feld und einem Weg ins Tal. Das Besondere: Es gibt keine einzige gezeichnete Grafikdatei – jede Wolke, jeder Grashalm und jedes Tier entsteht per Python-Code, Bild für Bild.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed mb-md">Das Wallpaper gibt es in zwei Stilen, Pixel Art und Flat-Illustration, und jeweils in vier Tageszeiten: Morgen, Tag, Golden Hour und Nacht. Je nach Uhrzeit wechselt die passende Version automatisch. In der Szene verstecken sich zehn Kleinigkeiten wie ein Hase, ein Fuchs, eine Katze, eine Eule oder ein Heißluftballon.</p>
+          <p class="font-body-lg text-on-surface-variant leading-relaxed">Jede Animation ist eine periodische Funktion der Loop-Phase und läuft eine ganze Zahl von Zyklen pro Durchlauf. So ist der 60-Sekunden-Loop nahtlos, ohne sichtbaren Sprung. Python mit Pillow rendert die Frames, ffmpeg baut daraus ein WebM-Video, das ein Plasma-Plugin abspielt – und pausiert, sobald ein Fenster maximiert ist.</p>
+        </div>
+        <div class="bg-surface-container-lowest rounded-2xl p-lg soft-elevation border border-surface-container h-fit">
+          <h3 class="font-headline-md text-headline-md text-primary mb-md">Projektdetails</h3>
+          <div class="space-y-sm">
+            <div>
+              <p class="font-caption text-on-surface-variant">Zeitraum</p>
+              <p class="font-body-md text-on-surface font-semibold">Oktober 2026</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Rolle</p>
+              <p class="font-body-md text-on-surface font-semibold">Solo-Projekt</p>
+            </div>
+            <div class="border-t border-surface-container pt-sm">
+              <p class="font-caption text-on-surface-variant">Technologien</p>
+              <div class="flex flex-wrap gap-xs mt-xs">
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Python</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">Pillow</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">ffmpeg</span>
+                <span class="px-sm py-xs bg-surface-container text-on-surface rounded-full font-caption">KDE Plasma</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-lg">Galerie</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-xl">
+        <div class="rounded-2xl overflow-hidden soft-elevation aspect-video">
+          <img src="images/farm/pixel_phases.png" alt="Pixel-Art-Stil in vier Tageszeiten" class="w-full h-full object-cover"/>
+        </div>
+        <div class="rounded-2xl overflow-hidden soft-elevation aspect-video">
+          <img src="images/farm/flat_phases.png" alt="Flat-Stil in vier Tageszeiten" class="w-full h-full object-cover"/>
+        </div>
+      </div>
+      <div class="flex justify-between items-center border-t border-surface-container pt-lg">
+        <button onclick="seiteWechseln('projects-clawd')" class="flex items-center gap-xs text-secondary font-label-md hover:gap-sm transition-all">
           <span class="material-symbols-outlined text-[20px]">arrow_back</span> Vorheriges Projekt
         </button>
         <div></div>
