@@ -788,8 +788,10 @@ const seiten = {
 
           <!-- Projekt 5: Clawd Widget -->
           <div class="projekt-block group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-surface-container-high/20 soft-elevation" onclick="seiteWechseln('projects-clawd')">
-            <div class="aspect-video overflow-hidden">
-              <img alt="Clawd Widget" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="images/clawd/demo.gif"/>
+            <div class="aspect-video overflow-hidden relative">
+              <!-- blurred still fills the 16:9 frame, the full gif sits on top -->
+              <img alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover" src="images/clawd/demo_bg.jpg"/>
+              <img alt="Clawd Widget" class="relative w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" src="images/clawd/demo.gif"/>
             </div>
             <div class="p-md">
               <div class="flex flex-wrap gap-xs mb-sm">
@@ -1120,8 +1122,10 @@ const seiten = {
       <button onclick="seiteWechseln('projects')" class="flex items-center gap-xs text-secondary font-label-md mb-lg hover:gap-sm transition-all">
         <span class="material-symbols-outlined text-[20px]">arrow_back</span> Alle Projekte
       </button>
-      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video">
-        <img src="images/clawd/demo.gif" alt="Clawd läuft über den Desktop und zeigt die Auswahl" class="w-full h-full object-cover"/>
+      <div class="rounded-3xl overflow-hidden soft-elevation mb-xl aspect-video relative">
+        <!-- blurred still fills the 16:9 frame, the full gif sits on top -->
+        <img src="images/clawd/demo_bg.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover"/>
+        <img src="images/clawd/demo.gif" alt="Clawd läuft über den Desktop und zeigt die Auswahl" class="relative w-full h-full object-contain"/>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-xl mb-xl">
         <div class="lg:col-span-2">
